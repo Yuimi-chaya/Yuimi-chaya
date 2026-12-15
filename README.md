@@ -14,9 +14,9 @@
 
 自由开发者，长期参与 [**CodexPlusPlus**](https://github.com/BigPizzaV3/CodexPlusPlus) 维护，做桌面端适配、交互和性能优化。
 
-**上下文一压缩，Agent 怎么又跑去做旧任务了？**
+**「诶诶诶，上下文一压缩，Agent 怎么又跑去做旧任务了???」**
 
-我在 Windows 上复现问题，把触发条件和会话记录[反馈给 Codex 团队](https://github.com/openai/codex/issues?q=is%3Aissue+author%3AYuimi-chaya)。<br>能通过工作流解决的，我把经验写进 [开发准则和项目交接工具](https://github.com/Yuimi-chaya/codex-development-guidelines)。
+**我就是负责在 Windows 上复现这样的问题**，并把触发条件和会话记录[反馈给 Codex 团队](https://github.com/openai/codex/issues?q=is%3Aissue+author%3AYuimi-chaya)。<br>我也参与社区 Codex 优化工具的修复和改进，努力让大家用得更顺手。<br>能通过工作流解决的，我把经验写进 [开发准则和项目交接工具](https://github.com/Yuimi-chaya/codex-development-guidelines)。
 
 [Yuimi Lab ↗](https://yuimi-chaya.github.io/)　·　[English](./README.en.md)
 
@@ -56,7 +56,7 @@
   </tbody>
 </table>
 
-<sub>每日更新 · 默认分支署名提交（含旧邮箱，按 SHA 去重） · 全部状态的 PR</sub>
+<sub>まだまだだね!</sub>
 
 <h3 align="center">工具箱</h3>
 
