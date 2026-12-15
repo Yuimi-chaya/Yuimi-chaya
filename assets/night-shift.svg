@@ -1,0 +1,81 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 252" role="img" aria-labelledby="title">
+  <title id="title">Yuimi Chaya — a cat watching the last train from the tea house</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #train { animation: ride 22s linear infinite }
+      @keyframes ride { from { transform: translateX(560px) } to { transform: translateX(-950px) } }
+      .spark { animation: glow 4s ease-in-out infinite alternate }
+      @keyframes glow { to { opacity: .28 } }
+      #steam { animation: rise 3s ease-out infinite }
+      @keyframes rise { from { opacity: 0 } 45% { opacity: .85 } to { opacity: 0; transform: translateY(-10px) } }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0.25" y2="1">
+      <stop stop-color="#13162f"/><stop offset=".43" stop-color="#3d386b"/>
+      <stop offset=".77" stop-color="#bd6992"/><stop offset="1" stop-color="#ffb38d"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#121329"/><stop offset=".38" stop-color="#191933" stop-opacity=".92"/>
+      <stop offset=".72" stop-color="#241a43" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#ffcca4" stop-opacity=".5"/><stop offset="1" stop-color="#ffacb1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="windows" width="39" height="29" patternUnits="userSpaceOnUse">
+      <path fill="#fcc399" d="M1 0h4v3H1zM8 0h4v3H8zM22 14h3v5h-3zM29 14h3v5h-3z"/>
+      <path fill="#aa9be0" d="M1 14h4v3H1zM15 7h3v4h-3zM34 7h3v4h-3z"/>
+    </pattern>
+    <path id="city" d="M300 220v-81h79v16h53v-32h26v12h26v-24h16v-8h9v8h8v34h12v-20h24v32h26v-42h37v30h21v-14h16v-13h23v40h20v-18h29v12h12v-35h26v17h26V99h25v58h22v-31h32v-13h22v24h60v83Z"/>
+    <path id="star" d="M0-6 1-1 5 0 1 1 0 6-1 1-5 0-1-1Z" fill="#ffeedb"/>
+    <g id="car">
+      <rect width="114" height="25" rx="4" fill="#322643"/>
+      <path stroke="#ec8791" stroke-width="2" d="M0 19h114"/>
+      <path fill="#ffe3a5" d="M5 5h12v9H5zM20 5h12v9H20zM37 5h4v11h-4zM44 5h4v11h-4zM53 5h12v9H53zM68 5h12v9H68zM85 5h4v11h-4zM92 5h4v11h-4zM101 5h9v9h-9z"/>
+      <path stroke="#76506b" stroke-width="2" d="M4 1h106M22 0v-2h19v2M70 0v-2h18v2"/>
+    </g>
+    <clipPath id="frame"><rect width="960" height="252" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h960v252H0z"/>
+    <circle cx="707" cy="75" r="128" fill="url(#light)"/>
+    <circle cx="707" cy="75" r="42" fill="#ffe1b4"/>
+    <path fill="#ffd0cd" opacity=".56" d="M576 92h44l14-4h37l5 2h57l-77 3zM684 105h54l10-4h68l-39 5zM475 70h74l8-3h29l-10 4z"/>
+    <path fill="#6e4a7c" d="m356 140 108-48 67 35 36-17 51 19 27-9 62 23 77-42 31 10 78-41 85 22v110H356Z"/>
+    <use xlink:href="#city" fill="#443964"/><use xlink:href="#city" fill="url(#windows)" opacity=".66"/>
+    <g stroke="#372945" fill="none">
+      <path d="M570 182V82h4v100m-12-94h20m-20 7h20m193 85V83h4v97m-12-91h20m-20 6h20" stroke-width="2"/>
+      <path d="M350 83q110 52 222 5 94 38 205 1 112 48 220-33M350 98q105 50 222-3 94 49 205 0 100 51 208-22"/>
+    </g>
+    <path fill="#29243e" d="M0 182h960v11H0zM515 192h18v60h-18zM687 192h18v60h-18zM859 192h18v60h-18z"/>
+    <g id="train">
+      <g transform="translate(489 157)">
+        <use xlink:href="#car"/><use xlink:href="#car" x="116"/><use xlink:href="#car" x="232"/><use xlink:href="#car" x="348"/>
+        <circle cx="2" cy="17" r="3" fill="#fff9b4"/><circle cx="2" cy="17" r="21" fill="url(#light)"/>
+      </g>
+    </g>
+    <path fill="#211c36" d="M0 229h426v-26h54v14h72v-12h33v12h23v-15h55v13h67v-7h55v-7h59v8h122v48H0Z"/>
+    <path fill="url(#shade)" d="M0 0h960v252H0z"/>
+    <g class="spark">
+      <use xlink:href="#star" x="431" y="61"/><use xlink:href="#star" x="609" y="42"/><use xlink:href="#star" x="800" y="49"/>
+      <path stroke="#fff8da" stroke-width="2" stroke-linecap="round" d="M385 34h.1M480 76h.1M548 28h.1M513 48h.1M743 20h.1M659 53h.1M460 144h.1M378 179h.1M844 67h.1"/>
+    </g>
+    <path fill="#120f24" d="M899 0h21v232h-21zM0 227h960v25H0zM777 0h190v12H814z"/>
+    <path stroke="#e79496" stroke-width="2" d="M500 228h460M898 0v227"/>
+    <!-- Window seat -->
+    <g fill="#120f24">
+      <path d="M786 228q-8-27 10-54l-4-15 2-25 14 12q8-2 17 0l14-13-1 25q3 11-6 19 20 20 11 51Z"/>
+      <path d="M836 219q37 16 39-9t-10-10" stroke="#120f24" stroke-width="9" fill="none" stroke-linecap="round"/>
+    </g>
+    <path stroke="#ffbc95" stroke-width="2" fill="none" d="M785 215q0-24 11-41l-4-15 2-25 14 12q8-2 17 0l14-13"/>
+    <path stroke="#e18aa0" stroke-width="4" d="M795 178q20 5 38 0"/>
+    <path d="M726 205h29v17l-4 5h-21l-4-5z" fill="#ef9b9f"/>
+    <path stroke="#ef9b9f" stroke-width="4" fill="none" d="M753 210q17-4 10 7l-9 3"/>
+    <path id="steam" d="M735 201c6-8-8-9 1-17m8 16c6-7-5-8 2-14" fill="none" stroke="#ffdbbf" stroke-width="2"/>
+    <g font-family="monospace" font-weight="bold" letter-spacing="3">
+      <text x="55" y="61" font-size="15" fill="#ffb2bc">夜 喫 茶  /  YUIMI LAB</text>
+      <text x="56" y="192" font-size="15" fill="#c7bde7" letter-spacing="2">AGENTS  ·  CODE  ·  STORIES</text>
+    </g>
+    <text x="48" y="146" font-size="78" font-family="Georgia, 'Times New Roman', serif" font-style="italic" fill="#fff0da">Yuimi Chaya</text>
+  </g>
+</svg>

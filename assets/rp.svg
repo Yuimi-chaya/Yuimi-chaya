@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="28" viewBox="0 0 94 28">
+  <title>LLM RP</title>
+  <rect width="94" height="28" rx="8" fill="#1d3d41"/>
+  <path fill="#9ce9d8" fill-rule="evenodd" d="M8 7h16v12h-9l-5 4v-4H8zM11 12v2h10v-2z"/>
+  <text x="31" y="19" font-family="Verdana, sans-serif" font-weight="bold" font-size="13" fill="#9ce9d8">LLM RP</text>
+</svg>
