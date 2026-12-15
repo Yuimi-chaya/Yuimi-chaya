@@ -1,3 +1,5 @@
+<div align="center">
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=34&duration=2600&pause=1600&color=9370DB&center=true&vCenter=true&width=520&height=56&lines=Hi%2C+I%27m+Yuimi+Chaya" alt="Hi, I'm Yuimi Chaya" />
 </p>
@@ -8,49 +10,72 @@
   <a href="https://github.com/openai/codex/issues?q=is%3Aissue+author%3AYuimi-chaya"><img src="./assets/feedback.svg" alt="Agent Product Feedback" /></a>
 </p>
 
-<img align="right" width="110" src="./assets/parfait.webp" alt="Chibi with a strawberry parfait" />
+<img width="78" src="./assets/parfait.webp" alt="Chibi with a strawberry parfait" />
 
 自由开发者，长期参与 [**CodexPlusPlus**](https://github.com/BigPizzaV3/CodexPlusPlus) 维护，做桌面端适配、交互和性能优化。
 
 **上下文一压缩，Agent 怎么又跑去做旧任务了？**
 
-这类问题是我研究 Agent 的起点。我在 Windows 上复现，整理触发条件和会话记录，[反馈给 Codex 团队](https://github.com/openai/codex/issues?q=is%3Aissue+author%3AYuimi-chaya)。能从工作流里改进的，就写进 [开发准则和项目交接工具](https://github.com/Yuimi-chaya/codex-development-guidelines)。
+我在 Windows 上复现问题，把触发条件和会话记录[反馈给 Codex 团队](https://github.com/openai/codex/issues?q=is%3Aissue+author%3AYuimi-chaya)。<br>能通过工作流解决的，我把经验写进 [开发准则和项目交接工具](https://github.com/Yuimi-chaya/codex-development-guidelines)。
 
 [Yuimi Lab ↗](https://yuimi-chaya.github.io/)　·　[English](./README.en.md)
 
-<br clear="right" />
+<h3 align="center">开源足迹</h3>
 
-### 开源足迹
+<table align="center">
+  <thead><tr><th align="center">项目</th><th align="center">Stars</th><th align="center">我的提交</th><th align="center">我发起的 PR</th><th align="center">简介</th></tr></thead>
+  <tbody>
+    <tr>
+      <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus">CodexPlusPlus</a></td>
+      <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus/stargazers"><img src="https://img.shields.io/github/stars/BigPizzaV3/CodexPlusPlus?style=flat-square&label=%E2%98%85&color=e0a85d" alt="Stars" /></a></td>
+      <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus/commits/HEAD/?author=Yuimi-chaya"><img src="https://img.shields.io/badge/commits-98-5678bd?style=flat-square" alt="98 commits" /></a></td>
+      <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus/pulls?q=is%3Apr+author%3AYuimi-chaya"><img src="https://img.shields.io/badge/PRs-67-8760b3?style=flat-square" alt="67 PRs" /></a></td>
+      <td align="center">Codex 桌面端扩展与性能优化</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/Yuimi-chaya/Yuimi-chaya.github.io">Yuimi Lab</a></td>
+      <td align="center"><a href="https://github.com/Yuimi-chaya/Yuimi-chaya.github.io/stargazers"><img src="https://img.shields.io/github/stars/Yuimi-chaya/Yuimi-chaya.github.io?style=flat-square&label=%E2%98%85&color=e0a85d" alt="Stars" /></a></td>
+      <td align="center"><a href="https://github.com/Yuimi-chaya/Yuimi-chaya.github.io/commits/HEAD/?author=Yuimi-chaya"><img src="https://img.shields.io/badge/commits-665-5678bd?style=flat-square" alt="665 commits" /></a></td>
+      <td align="center"><a href="https://github.com/Yuimi-chaya/Yuimi-chaya.github.io/pulls?q=is%3Apr+author%3AYuimi-chaya"><img src="https://img.shields.io/badge/PRs-1-8760b3?style=flat-square" alt="1 PRs" /></a></td>
+      <td align="center">多主题交互式 Astro 博客</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/Yuimi-chaya/codex-development-guidelines">Codex Guidelines</a></td>
+      <td align="center"><a href="https://github.com/Yuimi-chaya/codex-development-guidelines/stargazers"><img src="https://img.shields.io/github/stars/Yuimi-chaya/codex-development-guidelines?style=flat-square&label=%E2%98%85&color=e0a85d" alt="Stars" /></a></td>
+      <td align="center"><a href="https://github.com/Yuimi-chaya/codex-development-guidelines/commits/HEAD/?author=Yuimi-chaya"><img src="https://img.shields.io/badge/commits-15-5678bd?style=flat-square" alt="15 commits" /></a></td>
+      <td align="center"><a href="https://github.com/Yuimi-chaya/codex-development-guidelines/pulls?q=is%3Apr+author%3AYuimi-chaya"><img src="https://img.shields.io/badge/PRs-2-8760b3?style=flat-square" alt="2 PRs" /></a></td>
+      <td align="center">Agent 工作偏好与跨线程交接</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/Yuimi-chaya/llm-rp-role-prompt-authoring">LLM RP</a></td>
+      <td align="center"><a href="https://github.com/Yuimi-chaya/llm-rp-role-prompt-authoring/stargazers"><img src="https://img.shields.io/github/stars/Yuimi-chaya/llm-rp-role-prompt-authoring?style=flat-square&label=%E2%98%85&color=e0a85d" alt="Stars" /></a></td>
+      <td align="center"><a href="https://github.com/Yuimi-chaya/llm-rp-role-prompt-authoring/commits/HEAD/?author=Yuimi-chaya"><img src="https://img.shields.io/badge/commits-19-5678bd?style=flat-square" alt="19 commits" /></a></td>
+      <td align="center"><a href="https://github.com/Yuimi-chaya/llm-rp-role-prompt-authoring/pulls?q=is%3Apr+author%3AYuimi-chaya"><img src="https://img.shields.io/badge/PRs-0-8760b3?style=flat-square" alt="0 PRs" /></a></td>
+      <td align="center">角色对话提示词编写工具</td>
+    </tr>
+  </tbody>
+</table>
 
-| 项目 | Stars | 我的提交 | 我发起的 PR | 首次贡献 |
-| :--- | :---: | ---: | ---: | :---: |
-| [CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | [![Stars](https://img.shields.io/github/stars/BigPizzaV3/CodexPlusPlus?style=flat-square&label=%E2%98%85&color=e0a85d)](https://github.com/BigPizzaV3/CodexPlusPlus/stargazers) | [98](https://github.com/BigPizzaV3/CodexPlusPlus/commits/HEAD/?author=Yuimi-chaya) | [67](https://github.com/BigPizzaV3/CodexPlusPlus/pulls?q=is%3Apr+author%3AYuimi-chaya) | 2026.07 |
-| [Yuimi Lab](https://github.com/Yuimi-chaya/Yuimi-chaya.github.io) | [![Stars](https://img.shields.io/github/stars/Yuimi-chaya/Yuimi-chaya.github.io?style=flat-square&label=%E2%98%85&color=e0a85d)](https://github.com/Yuimi-chaya/Yuimi-chaya.github.io/stargazers) | [665](https://github.com/Yuimi-chaya/Yuimi-chaya.github.io/commits/HEAD/?author=Yuimi-chaya) | [1](https://github.com/Yuimi-chaya/Yuimi-chaya.github.io/pulls?q=is%3Apr+author%3AYuimi-chaya) | 2026.05 |
-| [Codex Guidelines](https://github.com/Yuimi-chaya/codex-development-guidelines) | [![Stars](https://img.shields.io/github/stars/Yuimi-chaya/codex-development-guidelines?style=flat-square&label=%E2%98%85&color=e0a85d)](https://github.com/Yuimi-chaya/codex-development-guidelines/stargazers) | [15](https://github.com/Yuimi-chaya/codex-development-guidelines/commits/HEAD/?author=Yuimi-chaya) | [2](https://github.com/Yuimi-chaya/codex-development-guidelines/pulls?q=is%3Apr+author%3AYuimi-chaya) | 2026.07 |
-| [LLM RP](https://github.com/Yuimi-chaya/llm-rp-role-prompt-authoring) | [![Stars](https://img.shields.io/github/stars/Yuimi-chaya/llm-rp-role-prompt-authoring?style=flat-square&label=%E2%98%85&color=e0a85d)](https://github.com/Yuimi-chaya/llm-rp-role-prompt-authoring/stargazers) | [19](https://github.com/Yuimi-chaya/llm-rp-role-prompt-authoring/commits/HEAD/?author=Yuimi-chaya) | [0](https://github.com/Yuimi-chaya/llm-rp-role-prompt-authoring/pulls?q=is%3Apr+author%3AYuimi-chaya) | 2026.09 |
+<sub>提交与 PR 统计截至 2026-12-15 · 默认分支署名提交 · 全部状态的 PR</sub>
 
-<sub>截至 2026-12-15，提交按默认分支的作者署名统计，PR 含所有状态。Stars 动态更新。</sub>
-
-### 工具箱
+<h3 align="center">工具箱</h3>
 
 <img src="./assets/tools.svg" width="470" alt="Git, VS Code, Blender, Docker, npm, GitHub Actions, PowerShell, Node.js · Codex, ChatGPT, Claude Code, Google Antigravity, Lean 4, Python, TypeScript, Astro" />
 
-### 番外篇
+<h3 align="center">番外篇</h3>
 
 <a href="https://yuimi-chaya.github.io/"><img src="./assets/kisara.svg" alt="Engage Kiss" /></a>
 <a href="https://yuimi-chaya.github.io/themes/fuyukawa-kagari/"><img src="./assets/fuyukawa.svg" alt="Fuyukawa Kagari" /></a>
 <img src="./assets/live2d.svg" alt="Live2D" />
 <a href="https://github.com/Yuimi-chaya/llm-rp-role-prompt-authoring"><img src="./assets/rp.svg" alt="LLM RP" /></a>
 
-我在 [Yuimi Lab](https://yuimi-chaya.github.io/) 给同一篇文章做了两套演出，也在 [LLM RP](https://github.com/Yuimi-chaya/llm-rp-role-prompt-authoring) 里琢磨，怎样让角色回一条像她自己会发的消息。
+我在 [Yuimi Lab](https://yuimi-chaya.github.io/) 给同一篇文章做了两套演出，<br>也在 [LLM RP](https://github.com/Yuimi-chaya/llm-rp-role-prompt-authoring) 里琢磨，怎样让角色回一条像她自己会发的消息。
 
 <p align="center">
-  <a href="https://yuimi-chaya.github.io/">
-    <img src="https://raw.githubusercontent.com/Yuimi-chaya/Yuimi-chaya.github.io/24f289d9ffe25721b1d48b495dc8c2b121a2f539/public/themes/kisara/assets/chibi/ayano.webp" height="78" alt="Ayano" />
-    <img src="https://raw.githubusercontent.com/Yuimi-chaya/Yuimi-chaya.github.io/24f289d9ffe25721b1d48b495dc8c2b121a2f539/public/themes/kisara/assets/chibi/shu.webp" height="78" alt="Shu" />
-    <img src="https://raw.githubusercontent.com/Yuimi-chaya/Yuimi-chaya.github.io/24f289d9ffe25721b1d48b495dc8c2b121a2f539/public/themes/kisara/assets/chibi/kisara.webp" height="78" alt="Kisara" />
-    <img src="https://raw.githubusercontent.com/Yuimi-chaya/Yuimi-chaya.github.io/24f289d9ffe25721b1d48b495dc8c2b121a2f539/public/themes/kisara/assets/chibi/sharon.webp" height="78" alt="Sharon" />
-  </a>
+  <a href="https://yuimi-chaya.github.io/"><img src="https://raw.githubusercontent.com/Yuimi-chaya/Yuimi-chaya.github.io/24f289d9ffe25721b1d48b495dc8c2b121a2f539/public/themes/kisara/assets/chibi/ayano.webp" height="78" alt="Ayano" /></a>
+  <a href="https://yuimi-chaya.github.io/"><img src="https://raw.githubusercontent.com/Yuimi-chaya/Yuimi-chaya.github.io/24f289d9ffe25721b1d48b495dc8c2b121a2f539/public/themes/kisara/assets/chibi/shu.webp" height="78" alt="Shu" /></a>
+  <a href="https://yuimi-chaya.github.io/"><img src="https://raw.githubusercontent.com/Yuimi-chaya/Yuimi-chaya.github.io/24f289d9ffe25721b1d48b495dc8c2b121a2f539/public/themes/kisara/assets/chibi/kisara.webp" height="78" alt="Kisara" /></a>
+  <a href="https://yuimi-chaya.github.io/"><img src="https://raw.githubusercontent.com/Yuimi-chaya/Yuimi-chaya.github.io/24f289d9ffe25721b1d48b495dc8c2b121a2f539/public/themes/kisara/assets/chibi/sharon.webp" height="78" alt="Sharon" /></a>
 </p>
 
 <p align="center"><sub>「木更，能帮我恢复一下上个线程的记忆吗？」<br>「可以呀，修。还记得上次是怎么付费的吗？」</sub></p>
@@ -58,3 +83,5 @@
 <p align="center">
   <a href="https://github.com/journey-ad/Moe-Counter"><img width="246" src="https://count.getloli.com/@Yuimi-chaya?theme=booru-smtg&padding=7&scale=1&pixelated=1&darkmode=auto" alt="访问计数 · booru-smtg" /></a>
 </p>
+
+</div>
