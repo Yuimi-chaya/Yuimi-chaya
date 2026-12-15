@@ -18,16 +18,19 @@ def api(*args):
 
 
 def counts(repo):
-    # No sha parameter: GitHub uses the default branch and resolves the author's account.
-    pages = api(f"repos/{repo}/commits?author={USER}&per_page=100",
-                "--paginate", "--jq", "length").split()
-    if not pages:
-        raise RuntimeError(f"No commit response for {repo}")
+    # The legacy noreply address isn't always linked to the GitHub account.
+    commits = set()
+    for author in (USER, f"{USER}@users.noreply.github.com"):
+        params = urlencode({"author": author, "per_page": 100})
+        commits.update(api(f"repos/{repo}/commits?{params}",
+                           "--paginate", "--jq", ".[].sha").split())
+    if not commits:
+        raise RuntimeError(f"No authored commits found for {repo}")
     query = urlencode({"q": f"repo:{repo} is:pr author:{USER}", "per_page": 1})
     prs = json.loads(api("search/issues?" + query))
     if prs["incomplete_results"]:
         raise RuntimeError(f"Incomplete PR search for {repo}")
-    return {"commits": sum(map(int, pages)), "PRs": prs["total_count"]}
+    return {"commits": len(commits), "PRs": prs["total_count"]}
 
 
 def main():

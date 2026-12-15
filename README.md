@@ -28,14 +28,14 @@
     <tr>
       <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus">CodexPlusPlus</a></td>
       <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus/stargazers"><img src="https://img.shields.io/github/stars/BigPizzaV3/CodexPlusPlus?style=flat-square&label=%E2%98%85&color=e0a85d" alt="Stars" /></a></td>
-      <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus/commits/HEAD/?author=Yuimi-chaya"><img src="https://img.shields.io/badge/commits-69-5678bd?style=flat-square" alt="69 commits" /></a></td>
+      <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus/commits/HEAD/?author=Yuimi-chaya"><img src="https://img.shields.io/badge/commits-98-5678bd?style=flat-square" alt="98 commits" /></a></td>
       <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus/pulls?q=is%3Apr+author%3AYuimi-chaya"><img src="https://img.shields.io/badge/PRs-67-8760b3?style=flat-square" alt="67 PRs" /></a></td>
       <td align="center">Codex 桌面端扩展与性能优化</td>
     </tr>
     <tr>
       <td align="center"><a href="https://github.com/Yuimi-chaya/Yuimi-chaya.github.io">Yuimi Lab</a></td>
       <td align="center"><a href="https://github.com/Yuimi-chaya/Yuimi-chaya.github.io/stargazers"><img src="https://img.shields.io/github/stars/Yuimi-chaya/Yuimi-chaya.github.io?style=flat-square&label=%E2%98%85&color=e0a85d" alt="Stars" /></a></td>
-      <td align="center"><a href="https://github.com/Yuimi-chaya/Yuimi-chaya.github.io/commits/HEAD/?author=Yuimi-chaya"><img src="https://img.shields.io/badge/commits-1-5678bd?style=flat-square" alt="1 commits" /></a></td>
+      <td align="center"><a href="https://github.com/Yuimi-chaya/Yuimi-chaya.github.io/commits/HEAD/?author=Yuimi-chaya"><img src="https://img.shields.io/badge/commits-665-5678bd?style=flat-square" alt="665 commits" /></a></td>
       <td align="center"><a href="https://github.com/Yuimi-chaya/Yuimi-chaya.github.io/pulls?q=is%3Apr+author%3AYuimi-chaya"><img src="https://img.shields.io/badge/PRs-1-8760b3?style=flat-square" alt="1 PRs" /></a></td>
       <td align="center">多主题交互式 Astro 博客</td>
     </tr>
@@ -56,7 +56,7 @@
   </tbody>
 </table>
 
-<sub>每日更新 · 默认分支署名提交 · 全部状态的 PR</sub>
+<sub>每日更新 · 默认分支署名提交（含旧邮箱，按 SHA 去重） · 全部状态的 PR</sub>
 
 <h3 align="center">工具箱</h3>
 
