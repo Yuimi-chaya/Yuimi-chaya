@@ -14,9 +14,9 @@
 
 I'm a freelance developer and a longtime contributor to [**CodexPlusPlus**](https://github.com/BigPizzaV3/CodexPlusPlus). I work on desktop compatibility, interaction design, and performance.
 
-**Why did the agent go back to an old task after context compaction?**
+**“Wait, wait, wait… Why did the agent go back to an old task after context compaction???”**
 
-I reproduce issues on Windows, trace the conversation, and [report my findings to the Codex team](https://github.com/openai/codex/issues?q=is%3Aissue+author%3AYuimi-chaya). <br>Lessons about workflow go into my [agent guidelines and project handoff tools](https://github.com/Yuimi-chaya/codex-development-guidelines).
+**I’m the one who reproduces these issues on Windows** and [sends the steps and session logs to the Codex team](https://github.com/openai/codex/issues?q=is%3Aissue+author%3AYuimi-chaya). <br>I also fix bugs and improve community-built Codex tools to make everyday use a little smoother.<br>Lessons about workflow go into my [agent guidelines and project handoff tools](https://github.com/Yuimi-chaya/codex-development-guidelines).
 
 [Yuimi Lab ↗](https://yuimi-chaya.github.io/) · [简体中文](./README.md)
 
@@ -56,7 +56,7 @@ I reproduce issues on Windows, trace the conversation, and [report my findings t
   </tbody>
 </table>
 
-<sub>Daily updates · Default-branch commits including legacy email, deduplicated by SHA · PRs in all states</sub>
+<sub>まだまだだね!</sub>
 
 <h3 align="center">Toolbox</h3>
 
