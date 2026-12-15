@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="162" height="28" viewBox="0 0 162 28">
+  <title>Agent Research</title>
+  <rect width="162" height="28" rx="8" fill="#302844"/>
+  <path d="M13 5h6m-5 0v7l-6 9q-1 2 2 2h12q3 0 2-2l-6-9V5m-7 12h10" stroke="#d6bcff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+  <text x="33" y="19" font-family="Verdana, sans-serif" font-weight="bold" font-size="13" fill="#d6bcff">Agent Research</text>
+</svg>
