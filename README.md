@@ -29,13 +29,13 @@
       <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus">CodexPlusPlus</a></td>
       <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus/stargazers"><img src="https://img.shields.io/github/stars/BigPizzaV3/CodexPlusPlus?style=flat-square&label=%E2%98%85&color=e0a85d" alt="Stars" /></a></td>
       <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus/commits/HEAD/?author=Yuimi-chaya"><img src="https://img.shields.io/badge/commits-100-5678bd?style=flat-square" alt="100 commits" /></a></td>
-      <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus/pulls?q=is%3Apr+author%3AYuimi-chaya"><img src="https://img.shields.io/badge/PRs-70-8760b3?style=flat-square" alt="70 PRs" /></a></td>
+      <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus/pulls?q=is%3Apr+author%3AYuimi-chaya"><img src="https://img.shields.io/badge/PRs-71-8760b3?style=flat-square" alt="71 PRs" /></a></td>
       <td align="center">Codex 桌面端扩展与性能优化</td>
     </tr>
     <tr>
       <td align="center"><a href="https://github.com/Yuimi-chaya/Yuimi-chaya.github.io">Yuimi Lab</a></td>
       <td align="center"><a href="https://github.com/Yuimi-chaya/Yuimi-chaya.github.io/stargazers"><img src="https://img.shields.io/github/stars/Yuimi-chaya/Yuimi-chaya.github.io?style=flat-square&label=%E2%98%85&color=e0a85d" alt="Stars" /></a></td>
-      <td align="center"><a href="https://github.com/Yuimi-chaya/Yuimi-chaya.github.io/commits/HEAD/?author=Yuimi-chaya"><img src="https://img.shields.io/badge/commits-695-5678bd?style=flat-square" alt="695 commits" /></a></td>
+      <td align="center"><a href="https://github.com/Yuimi-chaya/Yuimi-chaya.github.io/commits/HEAD/?author=Yuimi-chaya"><img src="https://img.shields.io/badge/commits-706-5678bd?style=flat-square" alt="706 commits" /></a></td>
       <td align="center"><a href="https://github.com/Yuimi-chaya/Yuimi-chaya.github.io/pulls?q=is%3Apr+author%3AYuimi-chaya"><img src="https://img.shields.io/badge/PRs-1-8760b3?style=flat-square" alt="1 PRs" /></a></td>
       <td align="center">多主题交互式 Astro 博客</td>
     </tr>
