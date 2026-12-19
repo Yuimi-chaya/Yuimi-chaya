@@ -29,7 +29,7 @@ I'm a freelance developer and a longtime contributor to [**CodexPlusPlus**](http
       <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus">CodexPlusPlus</a></td>
       <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus/stargazers"><img src="https://img.shields.io/github/stars/BigPizzaV3/CodexPlusPlus?style=flat-square&label=%E2%98%85&color=e0a85d" alt="Stars" /></a></td>
       <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus/commits/HEAD/?author=Yuimi-chaya"><img src="https://img.shields.io/badge/commits-100-5678bd?style=flat-square" alt="100 commits" /></a></td>
-      <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus/pulls?q=is%3Apr+author%3AYuimi-chaya"><img src="https://img.shields.io/badge/PRs-71-8760b3?style=flat-square" alt="71 PRs" /></a></td>
+      <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus/pulls?q=is%3Apr+author%3AYuimi-chaya"><img src="https://img.shields.io/badge/PRs-74-8760b3?style=flat-square" alt="74 PRs" /></a></td>
       <td align="center">Codex desktop extensions and performance</td>
     </tr>
     <tr>
