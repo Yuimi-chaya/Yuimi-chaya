@@ -35,7 +35,7 @@
     <tr>
       <td align="center"><a href="https://github.com/Yuimi-chaya/Yuimi-chaya.github.io">Yuimi Lab</a></td>
       <td align="center"><a href="https://github.com/Yuimi-chaya/Yuimi-chaya.github.io/stargazers"><img src="https://img.shields.io/github/stars/Yuimi-chaya/Yuimi-chaya.github.io?style=flat-square&label=%E2%98%85&color=e0a85d" alt="Stars" /></a></td>
-      <td align="center"><a href="https://github.com/Yuimi-chaya/Yuimi-chaya.github.io/commits/HEAD/?author=Yuimi-chaya"><img src="https://img.shields.io/badge/commits-706-5678bd?style=flat-square" alt="706 commits" /></a></td>
+      <td align="center"><a href="https://github.com/Yuimi-chaya/Yuimi-chaya.github.io/commits/HEAD/?author=Yuimi-chaya"><img src="https://img.shields.io/badge/commits-710-5678bd?style=flat-square" alt="710 commits" /></a></td>
       <td align="center"><a href="https://github.com/Yuimi-chaya/Yuimi-chaya.github.io/pulls?q=is%3Apr+author%3AYuimi-chaya"><img src="https://img.shields.io/badge/PRs-1-8760b3?style=flat-square" alt="1 PRs" /></a></td>
       <td align="center">多主题交互式 Astro 博客</td>
     </tr>
@@ -49,7 +49,7 @@
     <tr>
       <td align="center"><a href="https://github.com/Yuimi-chaya/llm-rp-role-prompt-authoring">LLM RP</a></td>
       <td align="center"><a href="https://github.com/Yuimi-chaya/llm-rp-role-prompt-authoring/stargazers"><img src="https://img.shields.io/github/stars/Yuimi-chaya/llm-rp-role-prompt-authoring?style=flat-square&label=%E2%98%85&color=e0a85d" alt="Stars" /></a></td>
-      <td align="center"><a href="https://github.com/Yuimi-chaya/llm-rp-role-prompt-authoring/commits/HEAD/?author=Yuimi-chaya"><img src="https://img.shields.io/badge/commits-19-5678bd?style=flat-square" alt="19 commits" /></a></td>
+      <td align="center"><a href="https://github.com/Yuimi-chaya/llm-rp-role-prompt-authoring/commits/HEAD/?author=Yuimi-chaya"><img src="https://img.shields.io/badge/commits-20-5678bd?style=flat-square" alt="20 commits" /></a></td>
       <td align="center"><a href="https://github.com/Yuimi-chaya/llm-rp-role-prompt-authoring/pulls?q=is%3Apr+author%3AYuimi-chaya"><img src="https://img.shields.io/badge/PRs-0-8760b3?style=flat-square" alt="0 PRs" /></a></td>
       <td align="center">角色对话提示词编写工具</td>
     </tr>
