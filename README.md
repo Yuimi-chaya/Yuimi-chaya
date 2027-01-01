@@ -28,8 +28,8 @@
     <tr>
       <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus">CodexPlusPlus</a></td>
       <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus/stargazers"><img src="https://img.shields.io/github/stars/BigPizzaV3/CodexPlusPlus?style=flat-square&label=%E2%98%85&color=e0a85d" alt="Stars" /></a></td>
-      <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus/commits/HEAD/?author=Yuimi-chaya"><img src="https://img.shields.io/badge/commits-118-5678bd?style=flat-square" alt="118 commits" /></a></td>
-      <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus/pulls?q=is%3Apr+author%3AYuimi-chaya"><img src="https://img.shields.io/badge/PRs-83-8760b3?style=flat-square" alt="83 PRs" /></a></td>
+      <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus/commits/HEAD/?author=Yuimi-chaya"><img src="https://img.shields.io/badge/commits-121-5678bd?style=flat-square" alt="121 commits" /></a></td>
+      <td align="center"><a href="https://github.com/BigPizzaV3/CodexPlusPlus/pulls?q=is%3Apr+author%3AYuimi-chaya"><img src="https://img.shields.io/badge/PRs-84-8760b3?style=flat-square" alt="84 PRs" /></a></td>
       <td align="center">Codex 桌面端扩展与性能优化</td>
     </tr>
     <tr>
